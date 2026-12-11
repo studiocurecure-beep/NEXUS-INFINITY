@@ -350,3 +350,14 @@ NEXUS now includes an explicit operating layer for capability-aware routing and 
 - `.github/workflows/quality.yml` runs the test and validation commands on pushes, pull requests, and manual dispatch.
 
 The new evaluation cases 45–47 cover adaptive routing, capability/permission honesty, and release regression gates. CI definitions are not test results: check the Actions run for actual execution status.
+
+
+## NEXUS AUTO: deterministic Skill routing
+
+`tools/route_task.py` adds a lightweight local router that scores explicit keyword rules against Skills present in the repository. It can suggest a small route and optionally generate a prompt pack:
+
+```bash
+python tools/route_task.py --task "Build a Roblox Studio game with Luau and RemoteEvents" --mode toqi --build
+```
+
+This is transparent keyword-based assistance, not an LLM or a guarantee of semantic understanding. Review the selected modules, especially for ambiguous or high-impact tasks. If no rule matches, select Skills manually.
