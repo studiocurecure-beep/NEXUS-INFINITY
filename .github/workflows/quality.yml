@@ -1,0 +1,34 @@
+name: NEXUS Quality Gates
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.12"]
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run exporter regression tests
+        run: python -m unittest discover -s tests -v
+      - name: Validate repository structure and syntax
+        run: python tools/validate_repository.py
+      - name: Smoke-test Skill discovery
+        run: python tools/export_prompt_pack.py --list
+      - name: Smoke-test portable pack generation
+        run: python tools/export_prompt_pack.py --skill ROBLOX-STUDIO --mode generic --output "${{ runner.temp }}/nexus-smoke-pack.md"
