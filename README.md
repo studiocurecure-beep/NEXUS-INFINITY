@@ -122,3 +122,9 @@ When a failure repeats, classify it before adding a new skill:
 7. Was the final response unclear?
 
 Improve the responsible layer, add a regression test, and update routing documentation. Avoid adding duplicate skills for problems that belong in an existing module.
+
+
+## Operating systems & reusable templates
+The `SYSTEMS/` directory contains the context pipeline, intelligence router, quality gates, iteration loop, and safe tool-execution protocol.
+
+The `TEMPLATES/` directory contains reusable working briefs, decision records, task contracts, skill specifications, and project handoffs. Use them when they reduce ambiguity or improve continuity; do not add process overhead to simple tasks.
