@@ -103,5 +103,24 @@ class PromptPackTests(unittest.TestCase):
             self.assertTrue(path.is_file(), str(path))
 
 
+    def test_improvement_proposals_are_review_only(self) -> None:
+        import propose_skill_improvements
+        sample = [{
+            "skill": "DEMO",
+            "path": "SKILLS/DEMO/SKILL.md",
+            "issues": [{"severity": "warning", "code": "missing-workflow", "message": "No workflow."}],
+        }]
+        report = propose_skill_improvements.build_proposals(sample)
+        self.assertIn("Needs human review", report)
+        self.assertIn("Original Skill files are never modified", report)
+        self.assertIn("ordered Workflow section", report)
+
+    def test_improvement_proposals_cover_all_auditor_codes(self) -> None:
+        import propose_skill_improvements
+        codes = {"missing-title", "very-short", "missing-identity", "missing-workflow",
+                 "missing-safety", "missing-delivery", "unclosed-code-fence", "read-failure"}
+        self.assertTrue(codes.issubset(set(propose_skill_improvements.GUIDANCE)))
+
+
 if __name__ == "__main__":
     unittest.main()
