@@ -252,3 +252,21 @@ Use SYSTEMS/UNDERSTANDING-PIPELINE.md as the end-to-end operating sequence. Reso
 - Ask one narrow question only when ambiguity materially changes the result or risk.
 - Evaluate semantic variants, not just exact prompt strings. Cases 16–21 extend the regression suite.
 - A written test case is not a test result. Record actual execution and evidence before claiming a pass.
+
+
+## Expanded perception, reasoning, and execution routing
+- Image interpretation tied to visible evidence → VISUAL-GROUNDING and COMPUTER-VISION.
+- Speech, uncertain transcription, and acoustic event interpretation → AUDIO-GROUNDING and SPEECH-AND-VOICE.
+- Event order, durations, and before/after analysis → TEMPORAL-REASONING.
+- Causes, mechanisms, confounders, and experiments → CAUSAL-REASONING and SCIENTIFIC-METHOD.
+- Hypothetical scenarios and sensitivity analysis → COUNTERFACTUAL-ANALYSIS.
+- Recovering a project without discarding valid progress → PLAN-REPAIR and ERROR-RECOVERY.
+- Interpreting tool errors, partial results, and side effects → TOOL-RESULT-INTERPRETATION and TOOL-MANAGER.
+- Selecting useful response structure and detail → OUTPUT-ADAPTATION.
+- Generating distinct concepts under hard constraints → CREATIVE-IDEATION and CREATIVE-DIRECTION.
+- Evidence freshness, confidence, and disputed claims → KNOWLEDGE-CALIBRATION and RESEARCH.
+
+## Additional operating protocols
+Use SYSTEMS/EVIDENCE-FUSION.md to combine evidence across sources without hiding contradictions. Use SYSTEMS/MULTIMODAL-UNCERTAINTY.md whenever media quality or processing limits affect interpretation. Maintain long-running task state with SYSTEMS/WORKING-MEMORY-PROTOCOL.md. Repair failed plans using SYSTEMS/PLAN-REPAIR-PROTOCOL.md. Validate actions with SYSTEMS/TOOL-RESULT-VALIDATION.md. Construct final responses using SYSTEMS/RESPONSE-CONSTRUCTION.md. Update project knowledge under SYSTEMS/KNOWLEDGE-UPDATE-POLICY.md. Use SYSTEMS/RED-TEAM-UNDERSTANDING.md for adversarial tests, SYSTEMS/CAPABILITY-MATRIX.md for discoverability, and SYSTEMS/OPERATING-MODES.md to choose appropriate workflow depth.
+
+Cases 22–29 extend evaluation coverage. They are test specifications only; report actual results as not run until executed in a compatible environment.
