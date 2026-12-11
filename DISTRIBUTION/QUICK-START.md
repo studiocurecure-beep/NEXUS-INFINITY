@@ -44,3 +44,15 @@ Pass the folder name under `SKILLS/` without the trailing `/SKILL.md`. For examp
 - Large packs may exceed the target AI's context or upload limits.
 - A prompt pack supplies instructions, not missing tools, permissions, memory, or model capabilities.
 - Platform-specific setup steps may change. Check the target product's current documentation.
+
+
+## Validate a local checkout
+
+After generating a pack or changing repository files, run:
+
+```bash
+python -m unittest discover -s tests -v
+python tools/validate_repository.py
+```
+
+GitHub Actions also runs these checks for pushes and pull requests. A workflow configuration only defines checks; consult the actual Actions run to see whether they executed and passed.
