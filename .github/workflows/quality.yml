@@ -42,3 +42,7 @@ jobs:
           python tools/catalog_skills.py --query "Roblox Luau" --json
       - name: Smoke-test portable pack generation
         run: python tools/export_prompt_pack.py --skill ROBLOX-STUDIO --mode generic --output "${{ runner.temp }}/nexus-smoke-pack.md"
+      - name: Smoke-test controlled Skill improvement proposals
+        run: |
+          python tools/propose_skill_improvements.py --json > "${{ runner.temp }}/nexus-skill-proposals.json"
+          python -c "import json, pathlib; json.loads(pathlib.Path('${{ runner.temp }}/nexus-skill-proposals.json').read_text())"
