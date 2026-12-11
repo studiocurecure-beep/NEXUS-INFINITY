@@ -82,3 +82,15 @@ python tools/propose_skill_improvements.py --output reports/skill-improvement-pr
 ```
 
 The output path must be new unless `--force` is explicitly supplied; that flag can replace only the selected report file. Suggestions are heuristic. Review each one, edit a candidate branch manually, then run the auditor, repository validator, regression tests, and relevant behavioral evaluations before merging.
+
+## Paired Skill version benchmark
+
+`benchmark_skill_versions.py` compares recorded evaluation results for a baseline and candidate Skill version using the exact same case IDs. Executed cases require evidence. Regressions and candidate critical failures block review eligibility; incomplete runs remain incomplete. It never runs a model and never auto-promotes a candidate.
+
+```bash
+python tools/benchmark_skill_versions.py --baseline baseline.json --candidate candidate.json
+python tools/benchmark_skill_versions.py --baseline baseline.json --candidate candidate.json --json
+python tools/benchmark_skill_versions.py --baseline baseline.json --candidate candidate.json --output reports/skill-benchmark.md
+```
+
+Each JSON file contains a `results` array. Each record needs `case_id`, `score` (`pass`, `partial`, `fail`, or `not_run`), `evidence`, and optional `critical_failure`, `latency_ms`, and `tokens`. Run the same cases with equivalent model/configuration/tool conditions and preserve raw outputs. See evaluation case 51. A candidate marked `eligible_for_human_review` still requires review of evidence and the exact Skill diff.
