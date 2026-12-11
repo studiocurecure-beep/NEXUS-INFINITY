@@ -365,3 +365,7 @@ This is transparent keyword-based assistance, not an LLM or a guarantee of seman
 ## Live Skill catalog
 
 Use `python tools/catalog_skills.py` to browse Skills from the current checkout, `--query "Roblox Luau"` to search their full contents, `--category programming` to filter, or `--json` to export machine-readable metadata. Categories are inferred from folder names and should be treated as navigation hints, not authoritative classifications.
+
+## Skill quality auditing
+
+Run `python tools/audit_skills.py` to inspect Skill structure and completeness signals, or add `--json` for machine-readable results. The audit is heuristic: warnings identify candidates for review, not proof that a Skill is incorrect. CI runs the auditor on every quality-gate workflow.
