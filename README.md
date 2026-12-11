@@ -369,3 +369,7 @@ Use `python tools/catalog_skills.py` to browse Skills from the current checkout,
 ## Skill quality auditing
 
 Run `python tools/audit_skills.py` to inspect Skill structure and completeness signals, or add `--json` for machine-readable results. The audit is heuristic: warnings identify candidates for review, not proof that a Skill is incorrect. CI runs the auditor on every quality-gate workflow.
+
+## Controlled Skill improvement loop
+
+`tools/propose_skill_improvements.py` converts current auditor findings into actionable review proposals. It is deliberately non-autonomous: it does not edit specialist Skills, create commits, or approve changes. Generate a Markdown or JSON report, review each suggestion, implement changes on a candidate branch, and run quality gates plus relevant behavioral evaluations before human approval. See `tools/README.md` and evaluation case 50.
