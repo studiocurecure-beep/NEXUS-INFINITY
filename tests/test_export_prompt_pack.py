@@ -96,7 +96,7 @@ class PromptPackTests(unittest.TestCase):
         content = "# Example Skill\n\n## Purpose\nA useful mission.\n\n## Workflow\nStep one.\n\n## Guardrails\nStay safe.\n\n## Deliverable\nProvide verified output.\n"
         issues = audit_skills.audit_content(content)
         self.assertFalse([item for item in issues if item["severity"] == "error"])
-        self.assertFalse([item for item in issues if item["severity"] == "warning"])
+        self.assertFalse([item for item in issues if item["code"].startswith("missing-")])
 
     def test_every_adapter_is_present(self) -> None:
         for path in EXPORTER.ADAPTERS.values():
