@@ -48,3 +48,16 @@ Apply SYSTEMS/UNDERSTANDING-PIPELINE.md and SYSTEMS/UNCERTAINTY-AND-CLARIFICATIO
 - Uncertain, stale, or conflicting factual claims → KNOWLEDGE-CALIBRATION.
 
 Use evidence fusion and multimodal uncertainty protocols when multiple sources or media are involved. Select only relevant modules and verify outputs before reporting completion.
+
+
+## Programming routing
+Classify by language, runtime, target, architecture, and requested outcome. Load PROGRAMMING-FOUNDATIONS, then only the specialist(s) needed:
+- Python → PYTHON-ENGINEERING; JavaScript/TypeScript → JAVASCRIPT-TYPESCRIPT.
+- Rust/Go/JVM/C/C++ → corresponding language engineering skill.
+- SQL/algorithms/design → SQL-QUERY-ENGINEERING, ALGORITHMS-DATA-STRUCTURES, SOFTWARE-DESIGN-PATTERNS.
+- Review/debug/refactor/version control → CODE-REVIEW, DEBUGGING-ROOT-CAUSE, REFACTORING-ENGINEERING, GIT-COLLABORATION.
+- Builds/tests → BUILD-PACKAGE-DEPENDENCY, UNIT-INTEGRATION-TESTING, PROPERTY-FUZZ-TESTING.
+- Mobile/desktop/game/embedded/distributed → matching platform or systems skill.
+- Documentation/migration/infrastructure → CODE-DOCUMENTATION-ENGINEERING, LEGACY-MIGRATION-ENGINEERING, CONFIG-INFRA-AS-CODE.
+
+Use SYSTEMS/PROGRAMMING-WORKFLOW.md and TEST-STRATEGY-MATRIX.md for substantial work. Preserve existing user changes. Route security-sensitive boundaries to CYBERSECURITY and SECURE-CODE-REVIEW. Report only checks actually performed.
