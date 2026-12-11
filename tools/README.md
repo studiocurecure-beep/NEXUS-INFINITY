@@ -70,3 +70,15 @@ python tools/audit_skills.py --strict
 ```
 
 The checks are quality signals, not a substitute for expert review. Missing sections and short content are warnings by default; malformed titles and unclosed code fences are errors. `--strict` also fails on warnings.
+
+## Controlled Skill improvement proposals
+
+`propose_skill_improvements.py` turns current auditor findings into a review queue. It never edits files under `SKILLS/`, never creates a commit, and never approves its own suggestions.
+
+```bash
+python tools/propose_skill_improvements.py
+python tools/propose_skill_improvements.py --json
+python tools/propose_skill_improvements.py --output reports/skill-improvement-proposals.md
+```
+
+The output path must be new unless `--force` is explicitly supplied; that flag can replace only the selected report file. Suggestions are heuristic. Review each one, edit a candidate branch manually, then run the auditor, repository validator, regression tests, and relevant behavioral evaluations before merging.
