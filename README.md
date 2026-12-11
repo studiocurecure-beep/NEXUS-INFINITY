@@ -320,3 +320,19 @@ Programming tasks should load only the relevant language/domain skill plus the s
 | ROBLOX-LUAU-PROGRAMMING | Luau, ModuleScripts, remotes, DataStores, and server authority |
 
 Additional programming regression cases 40–44 cover frontend/server boundaries, async cancellation, Roblox authority, reproducible builds, and ML data leakage.
+
+
+## Cross-platform distribution: use NEXUS with more AI products
+NEXUS is designed to work beyond any single AI platform. The repository separates portable Markdown knowledge from optional platform-specific features.
+
+- `ADAPTERS/README.md` explains the integration paths.
+- `ADAPTERS/UNIVERSAL-BOOTSTRAP.md` provides a platform-neutral startup instruction.
+- `ADAPTERS/CLAUDE.md` and `ADAPTERS/CHATGPT.md` describe setup patterns without assuming every account has the same features.
+- `ADAPTERS/TOQI-AND-OTHER-AIS.md` supports capable assistants that can browse, inspect media, or create assets but do not support native Skills/plugins.
+- `ADAPTERS/NO-SKILLS-MODE.md` is the fallback for prompt-only assistants.
+- `DISTRIBUTION/QUICK-START.md` explains how people can generate a portable prompt pack.
+- `tools/export_prompt_pack.py` combines the master workflow, core, router, a target adapter, and selected Skills into one Markdown file.
+
+Example: `python tools/export_prompt_pack.py --skill ROBLOX-STUDIO --skill ROBLOX-LUAU-PROGRAMMING --mode toqi`.
+
+Compatibility is capability-based, not brand-based. Markdown can carry instructions and knowledge; it cannot install plugins, grant permissions, create memory, or supply tools that the target AI does not expose. Generated packs are snapshots and should be regenerated after source changes.
