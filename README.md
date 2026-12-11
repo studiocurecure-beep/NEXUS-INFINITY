@@ -225,3 +225,33 @@ EVALUATIONS/CASES/ now includes cases 10–15 covering multimodal evidence, memo
 - SYSTEMS/FEEDBACK-TO-IMPROVEMENT.md turns corrections into root-cause fixes.
 - SYSTEMS/SEMANTIC-TEST-DATASET.md defines diverse noisy, multilingual, and multimodal test coverage.
 - EVALUATIONS/CASES/16–21 cover typos/slang, ambiguous references, missing constraints, corrections, implicit intent, and multimodal references.
+
+
+## Expanded perception, reasoning & execution capabilities
+| Module | Purpose |
+|---|---|
+| VISUAL-GROUNDING | Tie image interpretations to visible regions and spatial evidence |
+| AUDIO-GROUNDING | Handle transcription uncertainty, timing, and acoustic evidence |
+| TEMPORAL-REASONING | Reason about event order, durations, and change |
+| CAUSAL-REASONING | Separate causes, mechanisms, confounders, and correlations |
+| COUNTERFACTUAL-ANALYSIS | Compare hypothetical scenarios with explicit assumptions |
+| PLAN-REPAIR | Recover projects while preserving verified completed work |
+| TOOL-RESULT-INTERPRETATION | Validate tool responses, errors, and side effects |
+| OUTPUT-ADAPTATION | Shape deliverables for the user's goal and format |
+| CREATIVE-IDEATION | Generate distinct, feasible concepts under constraints |
+| KNOWLEDGE-CALIBRATION | Calibrate claims to evidence quality and freshness |
+
+## New operational systems
+- SYSTEMS/EVIDENCE-FUSION.md combines source evidence while preserving provenance and conflicts.
+- SYSTEMS/MULTIMODAL-UNCERTAINTY.md handles limitations in images, audio, video, and scans.
+- SYSTEMS/WORKING-MEMORY-PROTOCOL.md maintains project continuity without assuming unlimited memory.
+- SYSTEMS/PLAN-REPAIR-PROTOCOL.md defines bounded recovery after failures or scope changes.
+- SYSTEMS/TOOL-RESULT-VALIDATION.md verifies tool invocations, outputs, persistence, and side effects.
+- SYSTEMS/RESPONSE-CONSTRUCTION.md guides clear, evidence-grounded delivery.
+- SYSTEMS/KNOWLEDGE-UPDATE-POLICY.md governs corrections, decisions, freshness, and provenance.
+- SYSTEMS/RED-TEAM-UNDERSTANDING.md catalogs adversarial and stress tests.
+- SYSTEMS/CAPABILITY-MATRIX.md maps intended capabilities to modules and evidence.
+- SYSTEMS/OPERATING-MODES.md selects workflow depth based on complexity and risk.
+
+## Regression cases 22–29
+The evaluation suite now includes visual grounding, noisy audio, temporal ordering, causal reasoning, plan repair, conflicting tool outputs, confidence calibration, and creative constraint compliance. All cases remain specifications until executed and scored.
