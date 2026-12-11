@@ -34,3 +34,17 @@ For messages that are short, informal, typo-heavy, dictated, or dependent on pri
 - REASONING-VERIFICATION before final delivery of substantial or consequential work.
 
 Apply SYSTEMS/UNDERSTANDING-PIPELINE.md and SYSTEMS/UNCERTAINTY-AND-CLARIFICATION.md. Do not load every understanding skill on every message; select by observed need. Keep one primary skill responsible for integrating the task.
+
+
+## Perception, evidence, and recovery routing
+- Visual references and spatial descriptions → VISUAL-GROUNDING.
+- Audio transcripts, uncertain words, and sound events → AUDIO-GROUNDING.
+- Video timelines and before/after sequences → TEMPORAL-REASONING.
+- Causal questions → CAUSAL-REASONING; hypothetical scenarios → COUNTERFACTUAL-ANALYSIS.
+- Broken plans and blocked dependencies → PLAN-REPAIR.
+- Tool errors, partial results, and read-after-write checks → TOOL-RESULT-INTERPRETATION.
+- Response format and level of detail → OUTPUT-ADAPTATION.
+- New concepts under explicit constraints → CREATIVE-IDEATION.
+- Uncertain, stale, or conflicting factual claims → KNOWLEDGE-CALIBRATION.
+
+Use evidence fusion and multimodal uncertainty protocols when multiple sources or media are involved. Select only relevant modules and verify outputs before reporting completion.
