@@ -293,3 +293,20 @@ For software implementation, begin with PROGRAMMING-FOUNDATIONS and route select
 - Infrastructure/configuration code → CONFIG-INFRA-AS-CODE and CLOUD-ENGINEERING.
 
 For substantial code changes, follow SYSTEMS/PROGRAMMING-WORKFLOW.md, preserve the working tree per SYSTEMS/CODE-CHANGE-SAFETY.md, and choose tests using SYSTEMS/TEST-STRATEGY-MATRIX.md. Inspect existing code before proposing replacements. Never claim tests, builds, deployments, or benchmarks passed unless actually executed and observed. Require authorization for destructive or production-impacting actions.
+
+
+## Framework and platform programming routes
+- React components/hooks/state → REACT-ENGINEERING with FRONTEND-ENGINEERING.
+- Node.js runtimes, streams, and services → NODEJS-ENGINEERING with BACKEND-ENGINEERING.
+- Next.js rendering, caching, routing, server/client split → NEXTJS-ENGINEERING.
+- .NET/C# → DOTNET-C-SHARP-ENGINEERING.
+- PHP web systems → PHP-WEB-ENGINEERING.
+- Native iOS/Swift → SWIFT-IOS-ENGINEERING.
+- Flutter/Dart → DART-FLUTTER-ENGINEERING.
+- GraphQL APIs → GRAPHQL-API-ENGINEERING and API-INTEGRATION.
+- Container images → DOCKER-CONTAINER-ENGINEERING.
+- Kubernetes workloads → KUBERNETES-ENGINEERING and CLOUD-ENGINEERING.
+- ML model/data lifecycle → MACHINE-LEARNING-ENGINEERING and SCIENCE-DATA.
+- Roblox Luau implementation → ROBLOX-LUAU-PROGRAMMING, ROBLOX-STUDIO, and ROBLOX-TECHNICAL-ARCHITECTURE as needed.
+
+Do not load every framework module at once. Match the actual stack and version, inspect the project before editing, and validate server-side trust boundaries even when a client UI appears to restrict actions.
