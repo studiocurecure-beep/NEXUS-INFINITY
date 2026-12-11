@@ -115,3 +115,6 @@ The exporter test suite also checks that the deterministic route helper selects 
 
 ## Skill quality auditing
 - CASES/49-skill-quality-audit.md checks title, purpose, workflow, safety, delivery, and Markdown structure signals while distinguishing warnings from blockers.
+
+## Controlled Skill improvement proposals
+- CASES/50-controlled-skill-improvement.md verifies that suggestions are traceable, review-only, JSON-serializable, and do not modify source Skills. Do not mark it passed until executed with repository-state evidence.
