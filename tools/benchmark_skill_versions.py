@@ -27,7 +27,7 @@ def load_run(path: Path) -> dict[str, dict]:
             raise ValueError(f"{path}: result {index} has no valid case_id")
         if case_id in parsed:
             raise ValueError(f"{path}: duplicate case_id {case_id}")
-        if score not in VALID_SCORES:
+        if not isinstance(score, str) or score not in VALID_SCORES:
             raise ValueError(f"{path}: {case_id} has invalid score {score!r}")
         evidence = record.get("evidence", "")
         if score != "not_run" and (not isinstance(evidence, str) or not evidence.strip()):
