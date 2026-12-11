@@ -167,3 +167,38 @@ The `TEMPLATES/` directory contains reusable working briefs, decision records, t
 - SYSTEMS/AGENT-GOVERNANCE.md defines identities, permissions, handoff contracts, human oversight, data handling, and auditability.
 - SYSTEMS/RETRIEVAL-QUALITY-CHECKLIST.md checks source freshness, permissions, evidence coverage, citations, and injection resistance.
 - EVALUATIONS/CASES/ now includes approval boundaries, retrieval grounding, and loop/budget regression scenarios.
+
+
+## New capabilities: perception, science & product systems
+| Module | Purpose |
+|---|---|
+| COMPUTER-VISION | Visual inspection, OCR, detection, comparison, and evidence |
+| SPATIAL-INTELLIGENCE | Geometry, coordinate frames, transforms, and scene relations |
+| VIDEO-UNDERSTANDING | Temporal event analysis, timestamps, and audiovisual alignment |
+| SPEECH-AND-VOICE | Transcription, diarization, synthesis, and voice quality |
+| SCIENTIFIC-METHOD | Hypotheses, controlled investigation, and reproducibility |
+| SIMULATION-ENGINEERING | Computational models, sensitivity, and validation |
+| COMPILER-AND-LANGUAGE-TOOLS | Parsing, AST transformations, static analysis, and code generation |
+| RELEASE-ENGINEERING | Controlled releases, health checks, and rollback |
+| PRODUCT-ANALYTICS | Event taxonomy, funnels, cohorts, and retention |
+| FINANCIAL-MODELING | Transparent budgets, scenarios, and unit economics |
+| CONVERSATIONAL-DESIGN | Dialogue flows, clarification, recovery, and user control |
+| INFORMATION-ARCHITECTURE | Taxonomy, navigation, content models, and findability |
+| ROBLOX-UI-ENGINEERING | Responsive Roblox UI and client/server-safe interactions |
+| ROBLOX-MULTIPLAYER-TESTING | Replication, latency, concurrency, and exploit-resilient tests |
+| ROBLOX-LIVEOPS | Live events, telemetry, balancing, and safe updates |
+| CREATIVE-COMPUTING | Procedural visuals, shaders, and generative systems |
+
+## New operating systems
+- SYSTEMS/MEMORY-ARCHITECTURE.md defines working, episodic, semantic, project, and procedural memory lifecycles.
+- SYSTEMS/PLANNING-AND-EXECUTION-ENGINE.md defines bounded plans, dependencies, budgets, checkpoints, and stop conditions.
+- SYSTEMS/MULTIMODAL-PIPELINE.md defines traceable processing and alignment across media types.
+- SYSTEMS/TOOL-CATALOG-SCHEMA.md standardizes tool manifests, permissions, side effects, and invocation.
+- SYSTEMS/RELEASE-GATES.md defines evidence-based release readiness.
+- SYSTEMS/KNOWLEDGE-PROVENANCE.md tracks source lineage, freshness, and contradictions.
+- SYSTEMS/AGENT-FAILURE-MODES.md classifies failures and targeted recovery.
+- SYSTEMS/PRIVACY-DATA-LIFECYCLE.md covers minimization, access, retention, and deletion.
+- SYSTEMS/ROBLOX-PROJECT-PLAYBOOK.md maps game development from concept through live operations.
+
+## Regression evaluation library
+EVALUATIONS/CASES/ now includes cases 10–15 covering multimodal evidence, memory deletion, release rollback, Roblox server authority, spatial units/frames, and bounded retry behavior. These are test specifications, not proof that the system passed them.
