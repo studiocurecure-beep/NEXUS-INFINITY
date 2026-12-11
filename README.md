@@ -84,3 +84,41 @@ It is modular by design. Load CORE and only the modules relevant to the task. Mo
 
 ## Expansion
 Add a new module when a recurring capability gap appears. Each skill should define its mission, inputs, workflow, safeguards, failure handling, and output/quality criteria. Update the master router and this directory whenever a module is added.
+
+
+## Product, engineering & validation
+| Module | Purpose |
+|---|---|
+| PROMPT-ENGINEERING | Robust prompts and model instructions |
+| REQUIREMENTS-ENGINEERING | Testable specifications and traceability |
+| PRODUCT-STRATEGY | User needs, positioning, roadmap, validation |
+| API-INTEGRATION | Secure service connections and webhooks |
+| DATABASE-ENGINEERING | Data models, migrations, reliability |
+| TEST-AUTOMATION | Repeatable automated test suites |
+| DEVOPS-RELEASE | CI/CD, deployment, monitoring, rollback |
+| ACCESSIBILITY-ENGINEERING | Inclusive and accessible experiences |
+| PERFORMANCE-ENGINEERING | Profiling and measurable optimization |
+| PROJECT-ARCHITECTURE | System decomposition and technical decisions |
+| TECHNICAL-WRITING | Tutorials, runbooks, references, specifications |
+| EXPERIMENT-DESIGN | Controlled experiments and evidence |
+
+## Creative production & Roblox
+| Module | Purpose |
+|---|---|
+| VISUAL-REFERENCE-RESEARCH | Analyze references and derive design briefs |
+| ASSET-PIPELINE | Asset organization, export, integration, optimization |
+| CREATIVE-DIRECTION | Coherent visual and narrative direction |
+| ROBLOX-ECONOMY-BALANCE | Progression, rewards, currency, fairness |
+| ROBLOX-TECHNICAL-ARCHITECTURE | Server authority, remotes, persistence, security |
+
+## How to improve NEXUS
+When a failure repeats, classify it before adding a new skill:
+1. Was the user intent misunderstood?
+2. Was relevant context missing or stale?
+3. Was the task routed to the wrong module?
+4. Was the specification incomplete?
+5. Did execution or tool use fail?
+6. Was verification too weak?
+7. Was the final response unclear?
+
+Improve the responsible layer, add a regression test, and update routing documentation. Avoid adding duplicate skills for problems that belong in an existing module.
