@@ -1,0 +1,3 @@
+# Programming Workflow
+
+Capture goal, runtime/language versions, platform, interfaces, constraints, compatibility, security, and acceptance criteria. Inspect repository conventions and working tree. Reproduce or specify behavior, design the smallest coherent change, implement in small steps, then run formatting, static checks, targeted tests, and relevant broader tests. Review diffs for unintended changes, secrets, dependency churn, and missing docs. Never overwrite user work or fabricate test output. Report exact files and commands actually used.
