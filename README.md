@@ -255,3 +255,49 @@ EVALUATIONS/CASES/ now includes cases 10–15 covering multimodal evidence, memo
 
 ## Regression cases 22–29
 The evaluation suite now includes visual grounding, noisy audio, temporal ordering, causal reasoning, plan repair, conflicting tool outputs, confidence calibration, and creative constraint compliance. All cases remain specifications until executed and scored.
+
+
+## Programming engineering suite
+NEXUS now includes a dedicated programming track spanning language-specific engineering, algorithms, architecture, testing, debugging, code review, collaboration, builds, game/mobile/desktop development, embedded systems, distributed systems, and legacy modernization.
+
+### Programming skills
+| Skill | Focus |
+|---|---|
+| PROGRAMMING-FOUNDATIONS | Requirements, correctness, and implementation fundamentals |
+| PYTHON-ENGINEERING | Python applications, scripts, and libraries |
+| JAVASCRIPT-TYPESCRIPT | Modern JS/TS across browser and server |
+| RUST-ENGINEERING | Safe systems programming in Rust |
+| GO-ENGINEERING | Concurrent services and tooling in Go |
+| JAVA-KOTLIN-ENGINEERING | JVM application engineering |
+| C-CPP-ENGINEERING | Low-level C/C++ correctness and safety |
+| SQL-QUERY-ENGINEERING | SQL, schema, query planning, and migrations |
+| ALGORITHMS-DATA-STRUCTURES | Complexity-aware algorithms and structures |
+| SOFTWARE-DESIGN-PATTERNS | Maintainable software design |
+| CODE-REVIEW | Actionable correctness and risk review |
+| DEBUGGING-ROOT-CAUSE | Evidence-led root-cause diagnosis |
+| REFACTORING-ENGINEERING | Behavior-preserving structural change |
+| GIT-COLLABORATION | Safe version control and teamwork |
+| BUILD-PACKAGE-DEPENDENCY | Reproducible builds and dependency hygiene |
+| UNIT-INTEGRATION-TESTING | Layered automated testing |
+| PROPERTY-FUZZ-TESTING | Property-based and fuzz testing |
+| MOBILE-APP-ENGINEERING | Mobile lifecycle and platform engineering |
+| DESKTOP-APP-ENGINEERING | Desktop integration and packaging |
+| GAME-ENGINE-PROGRAMMING | Real-time game architecture |
+| EMBEDDED-IOT-ENGINEERING | Constrained devices and IoT |
+| REALTIME-DISTRIBUTED-PROGRAMMING | Concurrency and distributed semantics |
+| CODE-DOCUMENTATION-ENGINEERING | API docs, tutorials, and runbooks |
+| LEGACY-MIGRATION-ENGINEERING | Incremental modernization |
+| CONFIG-INFRA-AS-CODE | Versioned, safe infrastructure configuration |
+
+### Programming systems
+- `SYSTEMS/PROGRAMMING-WORKFLOW.md` defines the end-to-end code change lifecycle.
+- `SYSTEMS/PROGRAMMING-LANGUAGE-SELECTION.md` compares language choices by constraints and lifecycle cost.
+- `SYSTEMS/CODE-CHANGE-SAFETY.md` protects user work and production systems.
+- `SYSTEMS/TEST-STRATEGY-MATRIX.md` maps risk to test layers.
+- `SYSTEMS/DEBUGGING-PLAYBOOK.md` standardizes root-cause investigation.
+- `SYSTEMS/SOFTWARE-SUPPLY-CHAIN.md` covers dependency and build provenance.
+- `SYSTEMS/API-CONTRACT-DESIGN.md` defines robust service contracts.
+- `SYSTEMS/DATA-MIGRATION-PLAYBOOK.md` governs safe schema/data changes.
+- `EVALUATIONS/CASES/30–39` add programming correctness, debugging, supply-chain, concurrency, migration, test-integrity, repository-safety, API-security, performance, and language-selection cases.
+
+Programming tasks should load only the relevant language/domain skill plus the smallest useful combination of requirements, architecture, testing, security, and quality modules. Test specifications are not test results.
