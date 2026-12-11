@@ -270,3 +270,26 @@ Use SYSTEMS/UNDERSTANDING-PIPELINE.md as the end-to-end operating sequence. Reso
 Use SYSTEMS/EVIDENCE-FUSION.md to combine evidence across sources without hiding contradictions. Use SYSTEMS/MULTIMODAL-UNCERTAINTY.md whenever media quality or processing limits affect interpretation. Maintain long-running task state with SYSTEMS/WORKING-MEMORY-PROTOCOL.md. Repair failed plans using SYSTEMS/PLAN-REPAIR-PROTOCOL.md. Validate actions with SYSTEMS/TOOL-RESULT-VALIDATION.md. Construct final responses using SYSTEMS/RESPONSE-CONSTRUCTION.md. Update project knowledge under SYSTEMS/KNOWLEDGE-UPDATE-POLICY.md. Use SYSTEMS/RED-TEAM-UNDERSTANDING.md for adversarial tests, SYSTEMS/CAPABILITY-MATRIX.md for discoverability, and SYSTEMS/OPERATING-MODES.md to choose appropriate workflow depth.
 
 Cases 22–29 extend evaluation coverage. They are test specifications only; report actual results as not run until executed in a compatible environment.
+
+
+## Programming engineering routing
+For software implementation, begin with PROGRAMMING-FOUNDATIONS and route selectively:
+- Python scripts/services/data tooling → PYTHON-ENGINEERING.
+- Browser/server JavaScript or TypeScript → JAVASCRIPT-TYPESCRIPT; add FRONTEND-ENGINEERING or BACKEND-ENGINEERING as appropriate.
+- Rust, Go, JVM, C/C++ → RUST-ENGINEERING, GO-ENGINEERING, JAVA-KOTLIN-ENGINEERING, or C-CPP-ENGINEERING.
+- SQL and query optimization → SQL-QUERY-ENGINEERING plus DATABASE-ENGINEERING.
+- Algorithms and complexity → ALGORITHMS-DATA-STRUCTURES and MATHEMATICS-CORE.
+- Module boundaries and patterns → SOFTWARE-DESIGN-PATTERNS and PROJECT-ARCHITECTURE.
+- Pull-request review → CODE-REVIEW and SECURE-CODE-REVIEW when security is relevant.
+- Failure diagnosis → DEBUGGING-ROOT-CAUSE and ERROR-RECOVERY.
+- Behavior-preserving cleanup → REFACTORING-ENGINEERING.
+- Branches, commits, and conflicts → GIT-COLLABORATION.
+- Build systems and packages → BUILD-PACKAGE-DEPENDENCY and SOFTWARE-SUPPLY-CHAIN.
+- Test layers, property testing, fuzzing → UNIT-INTEGRATION-TESTING, TEST-AUTOMATION, and PROPERTY-FUZZ-TESTING.
+- Mobile/desktop/game/embedded software → MOBILE-APP-ENGINEERING, DESKTOP-APP-ENGINEERING, GAME-ENGINE-PROGRAMMING, or EMBEDDED-IOT-ENGINEERING.
+- Distributed/concurrent/realtime code → REALTIME-DISTRIBUTED-PROGRAMMING.
+- Docs and developer handoffs → CODE-DOCUMENTATION-ENGINEERING and TECHNICAL-WRITING.
+- Legacy modernization → LEGACY-MIGRATION-ENGINEERING.
+- Infrastructure/configuration code → CONFIG-INFRA-AS-CODE and CLOUD-ENGINEERING.
+
+For substantial code changes, follow SYSTEMS/PROGRAMMING-WORKFLOW.md, preserve the working tree per SYSTEMS/CODE-CHANGE-SAFETY.md, and choose tests using SYSTEMS/TEST-STRATEGY-MATRIX.md. Inspect existing code before proposing replacements. Never claim tests, builds, deployments, or benchmarks passed unless actually executed and observed. Require authorization for destructive or production-impacting actions.
