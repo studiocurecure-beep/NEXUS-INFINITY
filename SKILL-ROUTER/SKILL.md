@@ -70,3 +70,15 @@ Use SYSTEMS/PROGRAMMING-WORKFLOW.md and TEST-STRATEGY-MATRIX.md for substantial 
 - GraphQL → GRAPHQL-API-ENGINEERING; Docker → DOCKER-CONTAINER-ENGINEERING; Kubernetes → KUBERNETES-ENGINEERING.
 - Machine learning → MACHINE-LEARNING-ENGINEERING; Roblox scripting → ROBLOX-LUAU-PROGRAMMING.
 Load only the stack-specific skill(s) relevant to the repository and combine with testing/security/architecture only as needed.
+
+
+## Cross-platform delivery routing
+First classify the target AI by capabilities, not its brand:
+- Native Skills supported → use the platform's documented Skill import mechanism and focused NEXUS modules.
+- Project instructions or knowledge files supported → attach the universal bootstrap and selected modules.
+- Repository browsing supported → point the AI to exact public files; do not assume private repo access.
+- Only prompt/file input supported → generate a portable pack with `tools/export_prompt_pack.py`.
+- No native Skills/plugins but useful tools (web, video, 3D, code) available → use `ADAPTERS/TOQI-AND-OTHER-AIS.md` and route to relevant domain Skills.
+- Very limited context → use `ADAPTERS/NO-SKILLS-MODE.md`, CORE, router, and only a few specialist modules.
+
+Never infer that an AI has a capability because its brand or model family is named. Verify the current session's actual tools and file access. A text adapter provides instructions, not missing execution capabilities or permissions.
