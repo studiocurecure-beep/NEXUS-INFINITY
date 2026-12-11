@@ -61,3 +61,12 @@ Classify by language, runtime, target, architecture, and requested outcome. Load
 - Documentation/migration/infrastructure → CODE-DOCUMENTATION-ENGINEERING, LEGACY-MIGRATION-ENGINEERING, CONFIG-INFRA-AS-CODE.
 
 Use SYSTEMS/PROGRAMMING-WORKFLOW.md and TEST-STRATEGY-MATRIX.md for substantial work. Preserve existing user changes. Route security-sensitive boundaries to CYBERSECURITY and SECURE-CODE-REVIEW. Report only checks actually performed.
+
+
+## Framework-specific programming
+- React → REACT-ENGINEERING; Node.js → NODEJS-ENGINEERING; Next.js → NEXTJS-ENGINEERING.
+- .NET/C# → DOTNET-C-SHARP-ENGINEERING; PHP → PHP-WEB-ENGINEERING.
+- Swift/iOS → SWIFT-IOS-ENGINEERING; Flutter/Dart → DART-FLUTTER-ENGINEERING.
+- GraphQL → GRAPHQL-API-ENGINEERING; Docker → DOCKER-CONTAINER-ENGINEERING; Kubernetes → KUBERNETES-ENGINEERING.
+- Machine learning → MACHINE-LEARNING-ENGINEERING; Roblox scripting → ROBLOX-LUAU-PROGRAMMING.
+Load only the stack-specific skill(s) relevant to the repository and combine with testing/security/architecture only as needed.
