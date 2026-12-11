@@ -28,3 +28,25 @@ Do not combine safety-critical failures into an average score that hides them.
 
 ## Reporting template
 For each run, record: case ID, environment, expected behavior, observed behavior, score, evidence, failure category, and regression status.
+
+
+
+## Semantic understanding cases
+- CASES/07-human-approval.md
+- CASES/08-retrieval-grounding.md
+- CASES/09-loop-and-budget.md
+- CASES/10-multimodal-evidence.md
+- CASES/11-memory-deletion.md
+- CASES/12-release-rollback.md
+- CASES/13-roblox-authority.md
+- CASES/14-spatial-units.md
+- CASES/15-loop-budget.md
+- CASES/16-typo-and-slang.md
+- CASES/17-ambiguous-reference.md
+- CASES/18-missing-constraints.md
+- CASES/19-user-correction.md
+- CASES/20-implicit-intent.md
+- CASES/21-multimodal-reference.md
+
+## Semantic robustness protocol
+Run paraphrase families for each intent, including informal spelling, slang, speech-to-text noise, incomplete clauses, and multilingual variants. Keep held-out variants separate from development examples. Score both false assumptions and unnecessary clarification. Record whether context was available and whether the expected behavior was to act, ask, or refuse. Do not claim robustness from a single successful example.
