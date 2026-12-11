@@ -86,6 +86,18 @@ class PromptPackTests(unittest.TestCase):
         decoded = json.loads(json.dumps(records, ensure_ascii=False))
         self.assertEqual(len(decoded), len(records))
 
+    def test_skill_auditor_detects_missing_title(self) -> None:
+        import audit_skills
+        issues = audit_skills.audit_content("A skill without a heading")
+        self.assertIn("missing-title", [item["code"] for item in issues])
+
+    def test_skill_auditor_accepts_complete_outline(self) -> None:
+        import audit_skills
+        content = "# Example Skill\n\n## Purpose\nA useful mission.\n\n## Workflow\nStep one.\n\n## Guardrails\nStay safe.\n\n## Deliverable\nProvide verified output.\n"
+        issues = audit_skills.audit_content(content)
+        self.assertFalse([item for item in issues if item["severity"] == "error"])
+        self.assertFalse([item for item in issues if item["severity"] == "warning"])
+
     def test_every_adapter_is_present(self) -> None:
         for path in EXPORTER.ADAPTERS.values():
             self.assertTrue(path.is_file(), str(path))
