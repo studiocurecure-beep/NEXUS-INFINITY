@@ -361,3 +361,7 @@ python tools/route_task.py --task "Build a Roblox Studio game with Luau and Remo
 ```
 
 This is transparent keyword-based assistance, not an LLM or a guarantee of semantic understanding. Review the selected modules, especially for ambiguous or high-impact tasks. If no rule matches, select Skills manually.
+
+## Live Skill catalog
+
+Use `python tools/catalog_skills.py` to browse Skills from the current checkout, `--query "Roblox Luau"` to search their full contents, `--category programming` to filter, or `--json` to export machine-readable metadata. Categories are inferred from folder names and should be treated as navigation hints, not authoritative classifications.
