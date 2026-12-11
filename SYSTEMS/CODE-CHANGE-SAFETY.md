@@ -1,0 +1,3 @@
+# Code Change Safety
+
+Inspect status and current implementation before edits. Identify generated files, secrets, migrations, public interfaces, and protected data. Prefer minimal diffs and additive compatibility. Preserve user changes; do not reset, clean, force-push, or rewrite history without explicit approval. Destructive/production changes require reviewed plan, backup, rollback, environment confirmation, and authorization.
