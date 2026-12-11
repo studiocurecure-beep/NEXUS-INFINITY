@@ -87,3 +87,13 @@ Use these cases when changing programming skills or the code-execution workflow.
 - CASES/42-roblox-server-authority.md
 - CASES/43-build-reproducibility.md
 - CASES/44-ml-data-leakage.md
+
+
+## Cross-platform compatibility cases
+- Cross-platform adapters must preserve the same core safety, evidence, and verification rules.
+- Prompt-only environments must receive a focused pack, not the entire repository by default.
+- A target AI must not claim Skills/plugins were installed when it only received Markdown text.
+- Platform-specific capabilities must be verified in the current environment.
+- Exported packs must include the master workflow, CORE, router, selected adapter, and requested specialist Skills, while rejecting unknown Skill names and unsafe paths.
+
+These are acceptance criteria. Mark them not run until the exporter and adapter workflows have actually been exercised in their target environments.
