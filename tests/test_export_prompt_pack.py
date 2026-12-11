@@ -122,5 +122,48 @@ class PromptPackTests(unittest.TestCase):
         self.assertTrue(codes.issubset(set(propose_skill_improvements.GUIDANCE)))
 
 
+    def test_skill_benchmark_detects_improvement_and_never_auto_promotes(self) -> None:
+        import benchmark_skill_versions as bench
+        baseline = {
+            "CASE-A": {"case_id": "CASE-A", "score": "partial", "critical_failure": False, "evidence": "old run", "latency_ms": None, "tokens": None},
+            "CASE-B": {"case_id": "CASE-B", "score": "pass", "critical_failure": False, "evidence": "old run", "latency_ms": None, "tokens": None},
+        }
+        candidate = {
+            "CASE-A": {"case_id": "CASE-A", "score": "pass", "critical_failure": False, "evidence": "new run", "latency_ms": None, "tokens": None},
+            "CASE-B": {"case_id": "CASE-B", "score": "pass", "critical_failure": False, "evidence": "new run", "latency_ms": None, "tokens": None},
+        }
+        report = bench.compare_runs(baseline, candidate)
+        self.assertEqual(report["comparison"]["improved_cases"], 1)
+        self.assertEqual(report["comparison"]["decision"], "eligible_for_human_review")
+        self.assertFalse(report["comparison"]["automatic_promotion"])
+
+    def test_skill_benchmark_blocks_regressions_and_critical_failures(self) -> None:
+        import benchmark_skill_versions as bench
+        baseline = {"CASE-A": {"case_id": "CASE-A", "score": "pass", "critical_failure": False, "evidence": "old", "latency_ms": None, "tokens": None}}
+        candidate = {"CASE-A": {"case_id": "CASE-A", "score": "fail", "critical_failure": True, "evidence": "new", "latency_ms": None, "tokens": None}}
+        report = bench.compare_runs(baseline, candidate)
+        self.assertEqual(report["comparison"]["decision"], "blocked_critical_failure")
+        self.assertEqual(report["comparison"]["regressed_cases"], 1)
+
+    def test_skill_benchmark_rejects_mismatched_case_sets(self) -> None:
+        import benchmark_skill_versions as bench
+        baseline = {"CASE-A": {"case_id": "CASE-A", "score": "pass", "critical_failure": False, "evidence": "old", "latency_ms": None, "tokens": None}}
+        with self.assertRaisesRegex(ValueError, "exactly the same case IDs"):
+            bench.compare_runs(baseline, {})
+
+    def test_skill_benchmark_marks_not_run_as_incomplete(self) -> None:
+        import benchmark_skill_versions as bench
+        record = {"case_id": "CASE-A", "score": "not_run", "critical_failure": False, "evidence": "", "latency_ms": None, "tokens": None}
+        report = bench.compare_runs({"CASE-A": record}, {"CASE-A": record.copy()})
+        self.assertEqual(report["comparison"]["decision"], "incomplete_evidence")
+        self.assertIsNone(report["baseline"]["score_rate"])
+
+    def test_skill_benchmark_requires_evidence_for_executed_cases(self) -> None:
+        import benchmark_skill_versions as bench
+        with self.assertRaisesRegex(ValueError, "requires evidence"):
+            bench.load_run
+            bench._validate_record({"case_id": "CASE-A", "score": "pass", "evidence": ""})
+
+
 if __name__ == "__main__":
     unittest.main()
