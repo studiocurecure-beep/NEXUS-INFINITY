@@ -39,6 +39,23 @@ class PromptPackTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "outside repository"):
             EXPORTER.safe_read(outside)
 
+    def test_auto_router_selects_roblox_modules(self) -> None:
+        import route_task
+        route = route_task.route_task("Build a Roblox Studio game using Luau scripts and RemoteEvents")
+        selected = [skill for skill, _, _ in route]
+        self.assertIn("ROBLOX-STUDIO", selected)
+        self.assertIn("ROBLOX-LUAU-PROGRAMMING", selected)
+
+    def test_auto_router_rejects_empty_task(self) -> None:
+        import route_task
+        with self.assertRaisesRegex(ValueError, "cannot be empty"):
+            route_task.route_task("   ")
+
+    def test_auto_router_limits_skill_count(self) -> None:
+        import route_task
+        with self.assertRaisesRegex(ValueError, "between 1 and 8"):
+            route_task.route_task("Roblox game", max_skills=20)
+
     def test_every_adapter_is_present(self) -> None:
         for path in EXPORTER.ADAPTERS.values():
             self.assertTrue(path.is_file(), str(path))
