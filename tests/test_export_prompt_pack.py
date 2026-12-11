@@ -1,0 +1,48 @@
+"""Regression tests for the portable NEXUS prompt-pack exporter."""
+
+from __future__ import annotations
+
+import importlib.util
+from pathlib import Path
+import unittest
+
+SCRIPT = Path(__file__).resolve().parents[1] / "tools" / "export_prompt_pack.py"
+SPEC = importlib.util.spec_from_file_location("nexus_export_prompt_pack", SCRIPT)
+if SPEC is None or SPEC.loader is None:
+    raise RuntimeError("Unable to load prompt-pack exporter")
+EXPORTER = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(EXPORTER)
+
+
+class PromptPackTests(unittest.TestCase):
+    def test_discovers_roblox_skill(self) -> None:
+        self.assertIn("ROBLOX-STUDIO", EXPORTER.discover_skills())
+
+    def test_pack_contains_base_adapter_and_selected_skill(self) -> None:
+        pack = EXPORTER.build_pack(["ROBLOX-STUDIO"], "toqi")
+        self.assertIn("MASTER-INSTRUCTIONS.md", pack)
+        self.assertIn("SKILLS/CORE/SKILL.md", pack)
+        self.assertIn("SKILL-ROUTER/SKILL.md", pack)
+        self.assertIn("ADAPTERS/TOQI-AND-OTHER-AIS.md", pack)
+        self.assertIn("SKILLS/ROBLOX-STUDIO/SKILL.md", pack)
+
+    def test_duplicate_skills_are_deduplicated(self) -> None:
+        pack = EXPORTER.build_pack(["ROBLOX-STUDIO", "roblox-studio"], "generic")
+        self.assertEqual(pack.count("## SOURCE FILE: SKILLS/ROBLOX-STUDIO/SKILL.md"), 1)
+
+    def test_unknown_skill_is_rejected(self) -> None:
+        with self.assertRaisesRegex(ValueError, "Unknown skill"):
+            EXPORTER.build_pack(["THIS-SKILL-DOES-NOT-EXIST"], "universal")
+
+    def test_path_traversal_is_rejected(self) -> None:
+        outside = SCRIPT.parents[2] / "outside-nexus-test-file.txt"
+        with self.assertRaisesRegex(ValueError, "outside repository"):
+            EXPORTER.safe_read(outside)
+
+    def test_every_adapter_is_present(self) -> None:
+        for path in EXPORTER.ADAPTERS.values():
+            self.assertTrue(path.is_file(), str(path))
+
+
+if __name__ == "__main__":
+    unittest.main()
