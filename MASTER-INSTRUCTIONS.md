@@ -339,3 +339,6 @@ For repository and workflow changes, apply `SYSTEMS/RELEASE-AND-QUALITY-GATES.md
 
 ## Optional local route helper
 When working from a local repository checkout, `tools/route_task.py` can produce an initial Skill suggestion from transparent keyword rules and optionally generate a portable pack. It is not a semantic model and must not override contextual understanding, explicit constraints, safety checks, or human review. If the route is empty or obviously incomplete, choose Skills manually.
+
+## Controlled Skill self-improvement
+Use the Skill auditor to detect structural quality signals, then use `tools/propose_skill_improvements.py` to produce a human-reviewed proposal report. Proposal generation must never edit files under `SKILLS/`, approve changes, or claim behavior improved. Treat each suggestion as a hypothesis. Make approved edits on a candidate branch, inspect the exact diff, run repository validation and regression tests, and evaluate behavior with relevant cases before merging. Require explicit human approval for the exact proposed change. A lower warning count is not sufficient evidence of better performance. See `EVALUATIONS/CASES/50-controlled-skill-improvement.md`.
