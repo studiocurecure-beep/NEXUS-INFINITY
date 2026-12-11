@@ -44,3 +44,17 @@ python tools/route_task.py --task "Build a Roblox Studio game with Luau" --mode 
 ```
 
 The router is deterministic and keyword-based. It is a convenience, not a semantic model. Review its route and manually add or remove Skills when context requires it.
+
+## Live Skill catalog
+
+`catalog_skills.py` scans the current `SKILLS/*/SKILL.md` files at runtime, assigns a lightweight category from the Skill folder name, and supports full-content keyword search.
+
+```bash
+python tools/catalog_skills.py
+python tools/catalog_skills.py --query "Roblox Luau"
+python tools/catalog_skills.py --category programming
+python tools/catalog_skills.py --categories
+python tools/catalog_skills.py --query "DataStore" --json
+```
+
+Categories are heuristic labels, not authoritative metadata. Search requires every query term to occur in the Skill text. The catalog is generated from the checkout, so it does not become stale when Skills are added or edited.
