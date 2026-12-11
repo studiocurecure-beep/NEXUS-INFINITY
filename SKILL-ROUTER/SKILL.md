@@ -82,3 +82,11 @@ First classify the target AI by capabilities, not its brand:
 - Very limited context → use `ADAPTERS/NO-SKILLS-MODE.md`, CORE, router, and only a few specialist modules.
 
 Never infer that an AI has a capability because its brand or model family is named. Verify the current session's actual tools and file access. A text adapter provides instructions, not missing execution capabilities or permissions.
+
+
+## Capability-aware routing and verification
+Use `SYSTEMS/ADAPTIVE-ROUTING-ENGINE.md` for substantial multi-step tasks. Inspect active tools and permissions before planning around them. Treat unknown capabilities as unavailable until verified, and distinguish tool existence from authorization.
+
+For repository/tooling changes, include `SYSTEMS/RELEASE-AND-QUALITY-GATES.md`; for untrusted content or external actions, include `SYSTEMS/SECURITY-AND-TRUST-BOUNDARIES.md`; for cross-session continuation, include `SYSTEMS/PROJECT-STATE-HANDOFF.md`. Keep one primary Skill responsible for integration and route only the supporting Skills that change the outcome or reduce meaningful risk.
+
+The `tools/validate_repository.py` validator checks baseline structure, source syntax, JSON parsing, local Markdown links, and Skill directory structure. `tests/test_export_prompt_pack.py` covers exporter behavior. The GitHub Actions workflow runs these checks, but only an observed workflow run counts as execution evidence.
