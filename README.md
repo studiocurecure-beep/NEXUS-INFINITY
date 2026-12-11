@@ -128,3 +128,20 @@ Improve the responsible layer, add a regression test, and update routing documen
 The `SYSTEMS/` directory contains the context pipeline, intelligence router, quality gates, iteration loop, and safe tool-execution protocol.
 
 The `TEMPLATES/` directory contains reusable working briefs, decision records, task contracts, skill specifications, and project handoffs. Use them when they reduce ambiguity or improve continuity; do not add process overhead to simple tasks.
+
+
+## New specialist capabilities
+| Module | Purpose |
+|---|---|
+| AGENT-EVALUATION | Test agent behavior, reliability, regressions, and tool use |
+| OBSERVABILITY-ENGINEERING | Logs, metrics, traces, dashboards, and operational alerts |
+| DOCUMENT-INTELLIGENCE | Source-grounded analysis of PDFs, spreadsheets, slides, and scans |
+| UX-RESEARCH | Interviews, usability tests, product discovery, and evidence synthesis |
+| ANIMATION-RIGGING | Character rigs, deformation, animation states, and engine handoff |
+| 3D-TECHNICAL-ART | Game-ready assets, materials, optimization, and visual debugging |
+
+## Skill quality and evaluation
+- SYSTEMS/SKILL-QUALITY-STANDARD.md defines discoverability, instruction quality, progressive disclosure, execution checks, evaluation, and maintenance.
+- EVALUATIONS/README.md defines the test protocol and scoring.
+- EVALUATIONS/CASES/ contains six regression cases for intent, continuity, tool integrity, research, prompt injection, and routing.
+- Test specifications are not test results. Record actual model, tools, configuration, observations, and scores before claiming a pass.
