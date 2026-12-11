@@ -310,3 +310,18 @@ For substantial code changes, follow SYSTEMS/PROGRAMMING-WORKFLOW.md, preserve t
 - Roblox Luau implementation → ROBLOX-LUAU-PROGRAMMING, ROBLOX-STUDIO, and ROBLOX-TECHNICAL-ARCHITECTURE as needed.
 
 Do not load every framework module at once. Match the actual stack and version, inspect the project before editing, and validate server-side trust boundaries even when a client UI appears to restrict actions.
+
+
+## Cross-platform compatibility and distribution
+NEXUS must remain usable across different AI products, including assistants with native Skills/plugins and assistants that accept only ordinary prompts or files.
+
+1. Treat Markdown as the portable source format. Platform-specific adapters are optional wrappers around the same NEXUS principles.
+2. Start with `ADAPTERS/UNIVERSAL-BOOTSTRAP.md` when the target platform is unknown.
+3. For Claude, ChatGPT, Toqi, or another target, consult the matching file under `ADAPTERS/`. Do not assume feature availability from the product name alone.
+4. If native Skills are unsupported, use the relevant Skill files as reference text or generate a focused pack with `tools/export_prompt_pack.py`.
+5. Load only CORE, the router, and the smallest effective specialist set. Do not paste the entire repository into a limited context window.
+6. A prompt pack is a snapshot of instructions and knowledge. It does not install software, create plugins, grant tool permissions, provide persistent memory, or expand model context.
+7. Use only the target AI's actual available capabilities. Verify file access, browsing, video inspection, code execution, and artifact export before relying on them.
+8. Report which NEXUS files were consulted and which tools/actions were actually used. Never claim a module was installed or executed when it was only supplied as text.
+
+See `ADAPTERS/README.md` and `DISTRIBUTION/QUICK-START.md` for user setup and export instructions.
