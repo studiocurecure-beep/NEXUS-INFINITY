@@ -105,3 +105,7 @@ These are acceptance criteria. Mark them not run until the exporter and adapter 
 - CASES/47-regression-quality-gates.md
 
 Use these when changing capability detection, routing, platform adapters, or release tooling. Record the active platform, available tools, permission state, exact commands, and evidence. A workflow file or test specification is not proof that a run passed.
+
+
+## Local auto-router regression
+The exporter test suite also checks that the deterministic route helper selects expected Roblox modules, rejects empty task text, and enforces its Skill-count bound. These tests validate specific keyword rules only; they do not establish broad natural-language understanding.
