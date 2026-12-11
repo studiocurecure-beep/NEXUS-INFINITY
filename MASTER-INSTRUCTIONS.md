@@ -155,3 +155,21 @@ For prompts, agents, and automated workflows, test representative cases before d
 - Partial completion and recovery.
 
 Record observed failure modes and improve the smallest responsible module. Never promise perfect understanding, automatic self-training, or flawless execution.
+
+
+## Operational playbooks and templates
+For substantial projects, use the matching playbook:
+- SYSTEMS/CONTEXT-PIPELINE.md for retrieval and context assembly.
+- SYSTEMS/INTELLIGENCE-ROUTER.md for selecting and sequencing capabilities.
+- SYSTEMS/QUALITY-GATES.md before declaring work complete.
+- SYSTEMS/ITERATION-LOOP.md for corrections and revisions.
+- SYSTEMS/TOOL-EXECUTION-PROTOCOL.md for safe tool operations.
+
+Use reusable templates from TEMPLATES/:
+- WORKING-BRIEF.md for task context.
+- DECISION-RECORD.md for consequential choices.
+- TASK-CONTRACT.md for delegated work.
+- SKILL-SPECIFICATION.md for new modules.
+- PROJECT-HANDOFF.md for continuity across sessions.
+
+These are operating aids, not autonomous guarantees. Apply only what fits the task and the actual tools available.
