@@ -112,3 +112,6 @@ The exporter test suite also checks that the deterministic route helper selects 
 
 ## Skill discovery and catalog evaluation
 - CASES/48-live-skill-catalog.md checks dynamic discovery, full-content search, heuristic categories, and JSON output.
+
+## Skill quality auditing
+- CASES/49-skill-quality-audit.md checks title, purpose, workflow, safety, delivery, and Markdown structure signals while distinguishing warnings from blockers.
