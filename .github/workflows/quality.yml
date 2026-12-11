@@ -34,6 +34,8 @@ jobs:
         run: python tools/validate_repository.py
       - name: Smoke-test Skill discovery
         run: python tools/export_prompt_pack.py --list
+      - name: Audit Skill quality signals
+        run: python tools/audit_skills.py
       - name: Smoke-test live Skill catalog
         run: |
           python tools/catalog_skills.py --categories
