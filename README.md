@@ -145,3 +145,25 @@ The `TEMPLATES/` directory contains reusable working briefs, decision records, t
 - EVALUATIONS/README.md defines the test protocol and scoring.
 - EVALUATIONS/CASES/ contains six regression cases for intent, continuity, tool integrity, research, prompt injection, and routing.
 - Test specifications are not test results. Record actual model, tools, configuration, observations, and scores before claiming a pass.
+
+
+## Extended capabilities: retrieval, governance & engineering
+| Module | Purpose |
+|---|---|
+| RETRIEVAL-AUGMENTED-GENERATION | Permission-aware retrieval, reranking, grounding, and citations |
+| HUMAN-IN-THE-LOOP | Human approvals and escalation for consequential actions |
+| KNOWLEDGE-GRAPH | Entity relationships, provenance, and time-aware facts |
+| FRONTEND-ENGINEERING | Production web UI, state, responsiveness, and accessibility |
+| BACKEND-ENGINEERING | Services, APIs, authorization, reliability, and operations |
+| DATA-ENGINEERING | Ingestion, transformation, data quality, and lineage |
+| SECURE-CODE-REVIEW | Defensive code review and remediation |
+| INCIDENT-RESPONSE | Outage/security incident containment and recovery |
+| COST-OPTIMIZATION | Cost per successful task, budgets, and measured trade-offs |
+| LOCALIZATION-I18N | Multilingual and locale-aware product delivery |
+| ACCESSIBILITY-AUDIT | Evidence-based accessibility audits and remediation |
+
+## Additional operating systems
+- SYSTEMS/AGENT-ARCHITECTURE-PATTERNS.md describes sequential, router, parallel, orchestrator-worker, evaluator-optimizer, human approval, and recovery patterns.
+- SYSTEMS/AGENT-GOVERNANCE.md defines identities, permissions, handoff contracts, human oversight, data handling, and auditability.
+- SYSTEMS/RETRIEVAL-QUALITY-CHECKLIST.md checks source freshness, permissions, evidence coverage, citations, and injection resistance.
+- EVALUATIONS/CASES/ now includes approval boundaries, retrieval grounding, and loop/budget regression scenarios.
