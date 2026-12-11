@@ -228,3 +228,27 @@ Set explicit budgets, deadlines, retry limits, and stop conditions for multi-ste
 For persistent memory design, use SYSTEMS/MEMORY-ARCHITECTURE.md. For bounded plans, use SYSTEMS/PLANNING-AND-EXECUTION-ENGINE.md. For media preprocessing and evidence alignment, use SYSTEMS/MULTIMODAL-PIPELINE.md. For tool discovery and permission metadata, use SYSTEMS/TOOL-CATALOG-SCHEMA.md. For release decisions, use SYSTEMS/RELEASE-GATES.md. For source lineage, use SYSTEMS/KNOWLEDGE-PROVENANCE.md. For incident classification and recovery, use SYSTEMS/AGENT-FAILURE-MODES.md. For data handling, use SYSTEMS/PRIVACY-DATA-LIFECYCLE.md. For Roblox project phases and artifacts, use SYSTEMS/ROBLOX-PROJECT-PLAYBOOK.md.
 
 Add evaluation cases for any new failure mode. Cases 10–15 cover multimodal evidence, memory deletion, release rollback, Roblox authority, spatial transforms, and loop/budget control. Do not describe a case as passed until it has actually been executed and scored.
+
+
+
+## Advanced intent and language understanding
+For noisy, informal, fragmented, or dictated input, preserve the original meaning while normalizing only what is needed to interpret it. Route as follows:
+- Informal wording, slang, typos, fragments → PRAGMATIC-UNDERSTANDING and USER-INTENT-RECONSTRUCTION.
+- "This/that", "same as before", selected artifact or version → REFERENCE-RESOLUTION.
+- Exact requirements, exclusions, quantities, priorities, and acceptance tests → CONSTRAINT-EXTRACTION.
+- Context-supported assumptions and confidence calibration → CONTEXTUAL-INFERENCE.
+- "That's not what I meant", corrections, and iterative repair → MISUNDERSTANDING-RECOVERY.
+- Screenshots, sketches, examples, and "like this but..." → EXAMPLE-DRIVEN-SPECIFICATION with relevant perception skills.
+- Independent checks of conclusions, calculations, and output → REASONING-VERIFICATION.
+
+Use SYSTEMS/UNDERSTANDING-PIPELINE.md as the end-to-end operating sequence. Resolve context using SYSTEMS/CONTEXT-RESOLUTION-ORDER.md. Apply SYSTEMS/UNCERTAINTY-AND-CLARIFICATION.md before asking questions. For recurring failures, use SYSTEMS/FEEDBACK-TO-IMPROVEMENT.md and add a regression case to EVALUATIONS/.
+
+## Understanding quality requirements
+- Do not equate grammatical correctness with clarity; slang and typos can still express precise intent.
+- Never discard exact words such as "only", "exactly", "keep", "remove", "instead", or "do not".
+- When the user changes one dimension, preserve every compatible unnamed requirement.
+- Prefer conversation and project evidence over asking the user to repeat known information.
+- Infer reversible low-risk details; never infer consent, authorization, identity, or sensitive facts.
+- Ask one narrow question only when ambiguity materially changes the result or risk.
+- Evaluate semantic variants, not just exact prompt strings. Cases 16–21 extend the regression suite.
+- A written test case is not a test result. Record actual execution and evidence before claiming a pass.
