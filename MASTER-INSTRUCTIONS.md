@@ -204,3 +204,27 @@ Before adding or materially changing a Skill, apply SYSTEMS/SKILL-QUALITY-STANDA
 Use SYSTEMS/AGENT-ARCHITECTURE-PATTERNS.md to choose sequential, router, parallel, orchestrator-worker, evaluator-optimizer, approval, or recovery patterns. Use SYSTEMS/AGENT-GOVERNANCE.md for permissions, handoff contracts, auditability, and human oversight. Use SYSTEMS/RETRIEVAL-QUALITY-CHECKLIST.md for retrieval and grounding reviews.
 
 Set explicit budgets, deadlines, retry limits, and stop conditions for multi-step or multi-agent work. Detect repeated states and stop loops. Require approval immediately before consequential side effects, and bind approval to the exact reviewed arguments.
+
+
+## New specialist routing: perception, science, and product
+- Visual understanding, OCR, detection, and image inspection → COMPUTER-VISION and MULTIMODAL.
+- 3D coordinates, transforms, spatial relations, and scene reasoning → SPATIAL-INTELLIGENCE and 3D-STUDIO.
+- Timestamped video/event analysis → VIDEO-UNDERSTANDING and VIDEO-PRODUCTION.
+- Speech transcription, speaker turns, voice design, and subtitles → SPEECH-AND-VOICE and AUDIO-STUDIO.
+- Hypothesis-driven investigation and causal reasoning → SCIENTIFIC-METHOD and EXPERIMENT-DESIGN.
+- Computational models and numerical validation → SIMULATION-ENGINEERING, PHYSICS-ENGINE, and SCIENCE-DATA.
+- Parsing, syntax-aware refactoring, code generation, and compiler diagnostics → COMPILER-AND-LANGUAGE-TOOLS and ENGINEERING.
+- Release orchestration, deployment readiness, and rollback → RELEASE-ENGINEERING and DEVOPS-RELEASE.
+- Funnels, cohorts, retention, and telemetry analysis → PRODUCT-ANALYTICS and SCIENCE-DATA.
+- Budget scenarios, cash flow, and unit economics → FINANCIAL-MODELING.
+- Dialogue flows, repair, turn-taking, and confirmation UX → CONVERSATIONAL-DESIGN and UI-UX.
+- Taxonomies, navigation, content models, and findability → INFORMATION-ARCHITECTURE and DOCUMENT-INTELLIGENCE.
+- Roblox HUDs, shops, inventories, and responsive interfaces → ROBLOX-UI-ENGINEERING and ROBLOX-STUDIO.
+- Roblox replication, latency, concurrency, and multiplayer security testing → ROBLOX-MULTIPLAYER-TESTING and ROBLOX-TECHNICAL-ARCHITECTURE.
+- Roblox live events, telemetry, economy changes, and hotfixes → ROBLOX-LIVEOPS and ROBLOX-ECONOMY-BALANCE.
+- Procedural art, shader systems, and generative visual logic → CREATIVE-COMPUTING and 3D-TECHNICAL-ART.
+
+## New execution systems
+For persistent memory design, use SYSTEMS/MEMORY-ARCHITECTURE.md. For bounded plans, use SYSTEMS/PLANNING-AND-EXECUTION-ENGINE.md. For media preprocessing and evidence alignment, use SYSTEMS/MULTIMODAL-PIPELINE.md. For tool discovery and permission metadata, use SYSTEMS/TOOL-CATALOG-SCHEMA.md. For release decisions, use SYSTEMS/RELEASE-GATES.md. For source lineage, use SYSTEMS/KNOWLEDGE-PROVENANCE.md. For incident classification and recovery, use SYSTEMS/AGENT-FAILURE-MODES.md. For data handling, use SYSTEMS/PRIVACY-DATA-LIFECYCLE.md. For Roblox project phases and artifacts, use SYSTEMS/ROBLOX-PROJECT-PLAYBOOK.md.
+
+Add evaluation cases for any new failure mode. Cases 10–15 cover multimodal evidence, memory deletion, release rollback, Roblox authority, spatial transforms, and loop/budget control. Do not describe a case as passed until it has actually been executed and scored.
