@@ -373,3 +373,7 @@ Run `python tools/audit_skills.py` to inspect Skill structure and completeness s
 ## Controlled Skill improvement loop
 
 `tools/propose_skill_improvements.py` converts current auditor findings into actionable review proposals. It is deliberately non-autonomous: it does not edit specialist Skills, create commits, or approve changes. Generate a Markdown or JSON report, review each suggestion, implement changes on a candidate branch, and run quality gates plus relevant behavioral evaluations before human approval. See `tools/README.md` and evaluation case 50.
+
+## NEXUS Benchmark Lab
+
+`tools/benchmark_skill_versions.py` compares baseline and candidate Skill evaluation records across identical case IDs. It calculates coverage, weighted score rate, paired improvements/regressions, critical failures, and optional latency/token summaries. Executed cases require evidence. The tool does not execute a model or auto-promote a Skill; even a candidate eligible for human review requires explicit approval. See `tools/README.md` and evaluation case 51.
