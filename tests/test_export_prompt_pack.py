@@ -4,9 +4,11 @@ from __future__ import annotations
 
 import importlib.util
 from pathlib import Path
+import sys
 import unittest
 
 SCRIPT = Path(__file__).resolve().parents[1] / "tools" / "export_prompt_pack.py"
+sys.path.insert(0, str(SCRIPT.parent))
 SPEC = importlib.util.spec_from_file_location("nexus_export_prompt_pack", SCRIPT)
 if SPEC is None or SPEC.loader is None:
     raise RuntimeError("Unable to load prompt-pack exporter")
