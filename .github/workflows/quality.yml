@@ -34,5 +34,9 @@ jobs:
         run: python tools/validate_repository.py
       - name: Smoke-test Skill discovery
         run: python tools/export_prompt_pack.py --list
+      - name: Smoke-test live Skill catalog
+        run: |
+          python tools/catalog_skills.py --categories
+          python tools/catalog_skills.py --query "Roblox Luau" --json
       - name: Smoke-test portable pack generation
         run: python tools/export_prompt_pack.py --skill ROBLOX-STUDIO --mode generic --output "${{ runner.temp }}/nexus-smoke-pack.md"
