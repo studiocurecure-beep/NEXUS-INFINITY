@@ -94,3 +94,6 @@ The `tools/validate_repository.py` validator checks baseline structure, source s
 
 ## Local deterministic route helper
 `tools/route_task.py` can propose Skills using explicit keyword rules and optionally generate a pack. Treat it as a convenience, not as a replacement for contextual interpretation. Review its selected Skills, preserve user constraints, and manually adjust the route when the task is ambiguous or the matched terms are incidental.
+
+## Controlled Skill improvement and approval
+When the Skill auditor reports findings, use `tools/propose_skill_improvements.py` to create a review queue. Treat all suggestions as hypotheses, not automatic fixes. Never overwrite a specialist Skill as part of proposal generation. Implement approved edits on a candidate branch, inspect the exact diff, run structural and behavioral checks, and require human approval before merging. A lower warning count alone does not prove better task performance. Use EVALUATIONS/CASES/50-controlled-skill-improvement.md for this workflow.
