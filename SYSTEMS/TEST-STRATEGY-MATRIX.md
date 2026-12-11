@@ -1,0 +1,3 @@
+# Test Strategy Matrix
+
+Use formatting/static checks for code changes; unit tests for local logic; integration tests for boundaries; contract tests for APIs/events; end-to-end tests for critical journeys; performance tests for measured bottlenecks; security tests for trust boundaries; migration tests for data changes. Define determinism, fixtures, cleanup, environment, and coverage gaps. Coverage is a signal, not proof. Record flaky failures.
