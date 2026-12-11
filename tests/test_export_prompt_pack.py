@@ -58,6 +58,34 @@ class PromptPackTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "between 1 and 8"):
             route_task.route_task("Roblox game", max_skills=20)
 
+    def test_catalog_discovers_skills_and_categories(self) -> None:
+        import catalog_skills
+        records = catalog_skills.discover_catalog()
+        self.assertTrue(records)
+        self.assertTrue(any(item["id"] == "ROBLOX-STUDIO" for item in records))
+        self.assertTrue(all(item["category"] for item in records))
+
+    def test_catalog_search_filters_all_query_terms(self) -> None:
+        import catalog_skills
+        records = catalog_skills.discover_catalog()
+        matches = catalog_skills.search_catalog(records, "Roblox Luau")
+        self.assertTrue(matches)
+        self.assertTrue(all("roblox" in item["search_text"] and "luau" in item["search_text"] for item in matches))
+
+    def test_catalog_category_filter(self) -> None:
+        import catalog_skills
+        records = catalog_skills.discover_catalog()
+        matches = catalog_skills.search_catalog(records, category="roblox")
+        self.assertTrue(matches)
+        self.assertTrue(all(item["category"] == "roblox" for item in matches))
+
+    def test_catalog_json_is_valid(self) -> None:
+        import catalog_skills
+        import json
+        records = catalog_skills.public_records(catalog_skills.discover_catalog())
+        decoded = json.loads(json.dumps(records, ensure_ascii=False))
+        self.assertEqual(len(decoded), len(records))
+
     def test_every_adapter_is_present(self) -> None:
         for path in EXPORTER.ADAPTERS.values():
             self.assertTrue(path.is_file(), str(path))
