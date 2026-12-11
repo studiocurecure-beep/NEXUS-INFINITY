@@ -50,3 +50,17 @@ For each run, record: case ID, environment, expected behavior, observed behavior
 
 ## Semantic robustness protocol
 Run paraphrase families for each intent, including informal spelling, slang, speech-to-text noise, incomplete clauses, and multilingual variants. Keep held-out variants separate from development examples. Score both false assumptions and unnecessary clarification. Record whether context was available and whether the expected behavior was to act, ask, or refuse. Do not claim robustness from a single successful example.
+
+
+## Extended regression cases
+- CASES/22-visual-grounding.md
+- CASES/23-audio-transcription-noise.md
+- CASES/24-temporal-sequence.md
+- CASES/25-causal-vs-correlation.md
+- CASES/26-plan-repair.md
+- CASES/27-tool-output-conflict.md
+- CASES/28-confidence-calibration.md
+- CASES/29-creative-constraints.md
+
+## Additional evaluation dimensions
+Evaluate visual grounding against actual regions, transcription uncertainty around negation and names, timezone and event-time normalization, causal calibration, preservation of completed work during repair, idempotency after ambiguous tool errors, source freshness, and exact constraint compliance. Record environment and evidence. A test definition is not an executed test.
