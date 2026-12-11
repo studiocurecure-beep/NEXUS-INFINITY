@@ -19,3 +19,18 @@ If the task changes, re-evaluate the route rather than continuing with an obsole
 
 ## Transparency
 Do not claim a skill file was loaded unless it was actually available and consulted.
+
+
+
+## Understanding-first routing
+For messages that are short, informal, typo-heavy, dictated, or dependent on prior context, route through the smallest relevant combination:
+- PRAGMATIC-UNDERSTANDING for slang, shorthand, fragments, and noisy language.
+- USER-INTENT-RECONSTRUCTION for implied actions and incomplete prompts.
+- REFERENCE-RESOLUTION for pronouns, "continue", "same as before", and artifact/version selection.
+- CONSTRAINT-EXTRACTION for exact counts, exclusions, priorities, and acceptance criteria.
+- CONTEXTUAL-INFERENCE when context can fill gaps safely.
+- MISUNDERSTANDING-RECOVERY after user correction.
+- EXAMPLE-DRIVEN-SPECIFICATION for screenshots, sketches, and visual examples.
+- REASONING-VERIFICATION before final delivery of substantial or consequential work.
+
+Apply SYSTEMS/UNDERSTANDING-PIPELINE.md and SYSTEMS/UNCERTAINTY-AND-CLARIFICATION.md. Do not load every understanding skill on every message; select by observed need. Keep one primary skill responsible for integrating the task.
