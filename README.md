@@ -301,3 +301,22 @@ NEXUS now includes a dedicated programming track spanning language-specific engi
 - `EVALUATIONS/CASES/30–39` add programming correctness, debugging, supply-chain, concurrency, migration, test-integrity, repository-safety, API-security, performance, and language-selection cases.
 
 Programming tasks should load only the relevant language/domain skill plus the smallest useful combination of requirements, architecture, testing, security, and quality modules. Test specifications are not test results.
+
+
+### Frameworks, platforms, and specialist programming
+| Skill | Focus |
+|---|---|
+| REACT-ENGINEERING | React components, hooks, state, rendering, and accessibility |
+| NODEJS-ENGINEERING | Node runtimes, async services, streams, and tooling |
+| NEXTJS-ENGINEERING | Next.js routing, rendering, caching, and server/client boundaries |
+| DOTNET-C-SHARP-ENGINEERING | .NET and C# application engineering |
+| PHP-WEB-ENGINEERING | Secure, maintainable PHP web applications |
+| SWIFT-IOS-ENGINEERING | Swift and native iOS engineering |
+| DART-FLUTTER-ENGINEERING | Flutter cross-platform application development |
+| GRAPHQL-API-ENGINEERING | GraphQL schema, resolver, authorization, and query design |
+| DOCKER-CONTAINER-ENGINEERING | Secure, reproducible container images |
+| KUBERNETES-ENGINEERING | Kubernetes deployment, security, and operations |
+| MACHINE-LEARNING-ENGINEERING | Reproducible ML development and deployment |
+| ROBLOX-LUAU-PROGRAMMING | Luau, ModuleScripts, remotes, DataStores, and server authority |
+
+Additional programming regression cases 40–44 cover frontend/server boundaries, async cancellation, Roblox authority, reproducible builds, and ML data leakage.
