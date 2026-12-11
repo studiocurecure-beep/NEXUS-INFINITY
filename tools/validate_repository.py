@@ -10,7 +10,7 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-MARKDOWN_LINK = re.compile(r"!?[[^]]*](([^)]+))")
+MARKDOWN_LINK = re.compile(r"!?\[.*?\]\(([^)]+)\)", re.DOTALL)
 
 
 def check_required_files(errors: list[str]) -> None:
