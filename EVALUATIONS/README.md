@@ -97,3 +97,11 @@ Use these cases when changing programming skills or the code-execution workflow.
 - Exported packs must include the master workflow, CORE, router, selected adapter, and requested specialist Skills, while rejecting unknown Skill names and unsafe paths.
 
 These are acceptance criteria. Mark them not run until the exporter and adapter workflows have actually been exercised in their target environments.
+
+
+## Adaptive routing and operational quality cases
+- CASES/45-adaptive-routing.md
+- CASES/46-capability-honesty.md
+- CASES/47-regression-quality-gates.md
+
+Use these when changing capability detection, routing, platform adapters, or release tooling. Record the active platform, available tools, permission state, exact commands, and evidence. A workflow file or test specification is not proof that a run passed.
