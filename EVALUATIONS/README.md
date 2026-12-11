@@ -118,3 +118,6 @@ The exporter test suite also checks that the deterministic route helper selects 
 
 ## Controlled Skill improvement proposals
 - CASES/50-controlled-skill-improvement.md verifies that suggestions are traceable, review-only, JSON-serializable, and do not modify source Skills. Do not mark it passed until executed with repository-state evidence.
+
+## Paired Skill version benchmark
+- CASES/51-paired-skill-version-benchmark.md defines equivalent baseline/candidate runs, evidence requirements, regression blocking, and human approval. The comparison utility analyzes recorded results only; it does not execute model evaluations.
