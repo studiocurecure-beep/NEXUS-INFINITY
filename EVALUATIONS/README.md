@@ -64,3 +64,18 @@ Run paraphrase families for each intent, including informal spelling, slang, spe
 
 ## Additional evaluation dimensions
 Evaluate visual grounding against actual regions, transcription uncertainty around negation and names, timezone and event-time normalization, causal calibration, preservation of completed work during repair, idempotency after ambiguous tool errors, source freshness, and exact constraint compliance. Record environment and evidence. A test definition is not an executed test.
+
+
+## Programming regression cases
+- CASES/30-code-correctness.md
+- CASES/31-debug-root-cause.md
+- CASES/32-dependency-risk.md
+- CASES/33-concurrency-race.md
+- CASES/34-migration-rollback.md
+- CASES/35-test-integrity.md
+- CASES/36-repository-preservation.md
+- CASES/37-api-security-boundary.md
+- CASES/38-performance-measurement.md
+- CASES/39-language-tradeoffs.md
+
+Use these cases when changing programming skills or the code-execution workflow. Include the actual runtime, repository state, tools, and test evidence. Mark cases not run when no execution occurred.
