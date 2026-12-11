@@ -90,3 +90,7 @@ Use `SYSTEMS/ADAPTIVE-ROUTING-ENGINE.md` for substantial multi-step tasks. Inspe
 For repository/tooling changes, include `SYSTEMS/RELEASE-AND-QUALITY-GATES.md`; for untrusted content or external actions, include `SYSTEMS/SECURITY-AND-TRUST-BOUNDARIES.md`; for cross-session continuation, include `SYSTEMS/PROJECT-STATE-HANDOFF.md`. Keep one primary Skill responsible for integration and route only the supporting Skills that change the outcome or reduce meaningful risk.
 
 The `tools/validate_repository.py` validator checks baseline structure, source syntax, JSON parsing, local Markdown links, and Skill directory structure. `tests/test_export_prompt_pack.py` covers exporter behavior. The GitHub Actions workflow runs these checks, but only an observed workflow run counts as execution evidence.
+
+
+## Local deterministic route helper
+`tools/route_task.py` can propose Skills using explicit keyword rules and optionally generate a pack. Treat it as a convenience, not as a replacement for contextual interpretation. Review its selected Skills, preserve user constraints, and manually adjust the route when the task is ambiguous or the matched terms are incidental.
