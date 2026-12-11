@@ -185,3 +185,22 @@ These are operating aids, not autonomous guarantees. Apply only what fits the ta
 
 ## Skill authoring and evaluation gate
 Before adding or materially changing a Skill, apply SYSTEMS/SKILL-QUALITY-STANDARD.md. Add realistic regression cases in EVALUATIONS/ and run them when the environment permits. Record tests as not run when no execution occurred. Update README routing and this master routing list together. Keep Skills concise, specific, composable, and loaded only when relevant.
+
+
+## Retrieval, governance, and production engineering routing
+- Grounded answers from large knowledge bases → RETRIEVAL-AUGMENTED-GENERATION and DOCUMENT-INTELLIGENCE.
+- Entity relationships, provenance, temporal facts, and graph queries → KNOWLEDGE-GRAPH and KNOWLEDGE-ENGINE.
+- Consequential actions, external changes, and approval workflows → HUMAN-IN-THE-LOOP.
+- Production web interface implementation → FRONTEND-ENGINEERING, UI-UX, and ACCESSIBILITY-ENGINEERING.
+- Server-side services and API reliability → BACKEND-ENGINEERING, API-INTEGRATION, and DATABASE-ENGINEERING.
+- Ingestion, transformations, data lineage, and quality → DATA-ENGINEERING and SCIENCE-DATA.
+- Authorized defensive pull-request review → SECURE-CODE-REVIEW and CYBERSECURITY.
+- Active outages or suspected compromise → INCIDENT-RESPONSE and relevant engineering/security modules.
+- Model, API, and infrastructure cost control → COST-OPTIMIZATION and PERFORMANCE-ENGINEERING.
+- Multilingual product delivery → LOCALIZATION-I18N and LANGUAGE-ENGINE.
+- Structured accessibility audits → ACCESSIBILITY-AUDIT and ACCESSIBILITY-ENGINEERING.
+
+## Architecture pattern selection
+Use SYSTEMS/AGENT-ARCHITECTURE-PATTERNS.md to choose sequential, router, parallel, orchestrator-worker, evaluator-optimizer, approval, or recovery patterns. Use SYSTEMS/AGENT-GOVERNANCE.md for permissions, handoff contracts, auditability, and human oversight. Use SYSTEMS/RETRIEVAL-QUALITY-CHECKLIST.md for retrieval and grounding reviews.
+
+Set explicit budgets, deadlines, retry limits, and stop conditions for multi-step or multi-agent work. Detect repeated states and stop loops. Require approval immediately before consequential side effects, and bind approval to the exact reviewed arguments.
