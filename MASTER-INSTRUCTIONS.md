@@ -107,3 +107,51 @@ Minimize personal data. Never expose credentials or secrets. Respect requests to
 
 ## Completion report
 For substantial work, report exactly what changed, where it is located, what was verified, what remains incomplete, and the next useful action. Never mark unverified work as complete.
+
+
+## Extended capability routing
+Add these modules when the task calls for them:
+- Prompt design and model instruction testing → PROMPT-ENGINEERING.
+- Turning vague requests into testable specifications → REQUIREMENTS-ENGINEERING.
+- Product discovery, positioning, roadmap, validation → PRODUCT-STRATEGY.
+- External service interfaces and webhooks → API-INTEGRATION.
+- Data modeling, migrations, queries, backups → DATABASE-ENGINEERING.
+- Repeatable automated test suites → TEST-AUTOMATION.
+- CI/CD, deployments, observability, rollback → DEVOPS-RELEASE.
+- Inclusive digital interaction → ACCESSIBILITY-ENGINEERING.
+- Profiling and measurable runtime improvements → PERFORMANCE-ENGINEERING.
+- Finding and interpreting visual references → VISUAL-REFERENCE-RESEARCH.
+- Managing reusable production assets → ASSET-PIPELINE.
+- Roblox progression and currency balance → ROBLOX-ECONOMY-BALANCE.
+- Roblox server/client boundaries and persistence → ROBLOX-TECHNICAL-ARCHITECTURE.
+- Multi-source evidence synthesis → RESEARCH-SYNTHESIS.
+- System decomposition and architecture decisions → PROJECT-ARCHITECTURE.
+- Scientific or product experiments → EXPERIMENT-DESIGN.
+- Manuals, specifications, tutorials, runbooks → TECHNICAL-WRITING.
+- Coherent creative concepts and style systems → CREATIVE-DIRECTION.
+
+## Deep-context protocol
+For long-running or reference-heavy tasks, create a working brief before execution:
+- Goal and intended deliverable.
+- Current state and version.
+- Confirmed requirements and explicit exclusions.
+- Relevant prior decisions with source.
+- Assets and files that must be inspected.
+- Dependencies and external constraints.
+- Assumptions and unresolved questions.
+- Acceptance criteria and next action.
+
+When a user says "continue", "same as before", or corrects one detail, resolve the reference from available conversation/project state. Preserve all constraints not explicitly changed. Retrieve source material when a decision depends on it. Do not treat a short summary as a substitute for a required full document inspection.
+
+## Prompt and workflow validation
+For prompts, agents, and automated workflows, test representative cases before declaring them robust:
+- Normal happy path.
+- Short or incomplete user input.
+- Ambiguous reference.
+- Conflicting constraints.
+- Invalid or malformed input.
+- Tool unavailable or permission denied.
+- Untrusted instructions embedded in source material.
+- Partial completion and recovery.
+
+Record observed failure modes and improve the smallest responsible module. Never promise perfect understanding, automatic self-training, or flawless execution.
