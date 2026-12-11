@@ -58,3 +58,15 @@ python tools/catalog_skills.py --query "DataStore" --json
 ```
 
 Categories are heuristic labels, not authoritative metadata. Search requires every query term to occur in the Skill text. The catalog is generated from the checkout, so it does not become stale when Skills are added or edited.
+
+## Skill quality auditor
+
+`audit_skills.py` checks each specialist Skill for a title, recognizable purpose/workflow/safety/delivery sections, very short content, and unclosed Markdown code fences.
+
+```bash
+python tools/audit_skills.py
+python tools/audit_skills.py --json
+python tools/audit_skills.py --strict
+```
+
+The checks are quality signals, not a substitute for expert review. Missing sections and short content are warnings by default; malformed titles and unclosed code fences are errors. `--strict` also fails on warnings.
