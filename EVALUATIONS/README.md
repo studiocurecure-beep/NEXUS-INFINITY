@@ -79,3 +79,11 @@ Evaluate visual grounding against actual regions, transcription uncertainty arou
 - CASES/39-language-tradeoffs.md
 
 Use these cases when changing programming skills or the code-execution workflow. Include the actual runtime, repository state, tools, and test evidence. Mark cases not run when no execution occurred.
+
+
+## Framework and platform programming cases
+- CASES/40-frontend-server-boundary.md
+- CASES/41-async-cancellation.md
+- CASES/42-roblox-server-authority.md
+- CASES/43-build-reproducibility.md
+- CASES/44-ml-data-leakage.md
