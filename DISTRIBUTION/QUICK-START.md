@@ -56,3 +56,14 @@ python tools/validate_repository.py
 ```
 
 GitHub Actions also runs these checks for pushes and pull requests. A workflow configuration only defines checks; consult the actual Actions run to see whether they executed and passed.
+
+
+## Let NEXUS suggest a Skill route
+
+Use the local deterministic router when you want a starting point:
+
+```bash
+python tools/route_task.py --task "Build a Roblox Studio game with Luau" --mode toqi --build
+```
+
+It prints the matched Skills and creates `dist/NEXUS-AUTO-PACK.md`. The rules are keyword-based and intentionally inspectable; review the result and manually adjust Skills for ambiguous tasks.
