@@ -173,3 +173,15 @@ Use reusable templates from TEMPLATES/:
 - PROJECT-HANDOFF.md for continuity across sessions.
 
 These are operating aids, not autonomous guarantees. Apply only what fits the task and the actual tools available.
+
+
+## Additional specialist routing
+- Agent and Skill reliability, regression testing, model comparisons → AGENT-EVALUATION and BENCHMARK-LAB.
+- Production logs, traces, metrics, alerts, and AI workflow diagnostics → OBSERVABILITY-ENGINEERING and DEVOPS-RELEASE.
+- PDF, spreadsheet, slide, scan, and multi-document extraction or synthesis → DOCUMENT-INTELLIGENCE and MULTIMODAL.
+- Interviews, usability studies, product discovery, and behavioral evidence → UX-RESEARCH and PRODUCT-STRATEGY.
+- Character skeletons, rigging, deformation, retargeting, animation states → ANIMATION-RIGGING and MOTION-STUDIO.
+- Game-ready 3D asset quality, materials, lighting, LODs, and optimization → 3D-TECHNICAL-ART and 3D-STUDIO.
+
+## Skill authoring and evaluation gate
+Before adding or materially changing a Skill, apply SYSTEMS/SKILL-QUALITY-STANDARD.md. Add realistic regression cases in EVALUATIONS/ and run them when the environment permits. Record tests as not run when no execution occurred. Update README routing and this master routing list together. Keep Skills concise, specific, composable, and loaded only when relevant.
