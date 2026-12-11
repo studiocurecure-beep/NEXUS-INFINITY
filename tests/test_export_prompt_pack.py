@@ -160,9 +160,14 @@ class PromptPackTests(unittest.TestCase):
 
     def test_skill_benchmark_requires_evidence_for_executed_cases(self) -> None:
         import benchmark_skill_versions as bench
-        with self.assertRaisesRegex(ValueError, "requires evidence"):
-            bench.load_run
-            bench._validate_record({"case_id": "CASE-A", "score": "pass", "evidence": ""})
+        import json
+        import tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "run.json"
+            path.write_text(json.dumps({"results": [{"case_id": "CASE-A", "score": "pass", "evidence": ""}]}), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "requires evidence"):
+                bench.load_run(path)
 
 
 if __name__ == "__main__":
