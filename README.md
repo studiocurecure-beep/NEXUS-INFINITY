@@ -336,3 +336,17 @@ NEXUS is designed to work beyond any single AI platform. The repository separate
 Example: `python tools/export_prompt_pack.py --skill ROBLOX-STUDIO --skill ROBLOX-LUAU-PROGRAMMING --mode toqi`.
 
 Compatibility is capability-based, not brand-based. Markdown can carry instructions and knowledge; it cannot install plugins, grant permissions, create memory, or supply tools that the target AI does not expose. Generated packs are snapshots and should be regenerated after source changes.
+## Adaptive intelligence, capability awareness & release quality
+
+NEXUS now includes an explicit operating layer for capability-aware routing and project integrity:
+
+- `SYSTEMS/ADAPTIVE-ROUTING-ENGINE.md` defines intent classification, minimal Skill selection, dependency order, capability states, bounded execution, and recovery.
+- `SYSTEMS/CAPABILITY-REGISTRY-SPEC.md` defines an evidence-backed registry for tools, permissions, limits, freshness, and fallbacks.
+- `SYSTEMS/RELEASE-AND-QUALITY-GATES.md` defines scope, static, behavioral, integration, and release-report gates.
+- `SYSTEMS/SECURITY-AND-TRUST-BOUNDARIES.md` defines trust zones, prompt-injection handling, least privilege, and incident response.
+- `SYSTEMS/PROJECT-STATE-HANDOFF.md` standardizes safe continuity across sessions and AI platforms.
+- `tools/validate_repository.py` checks required files, Python/JSON syntax, local Markdown links, and Skill structure.
+- `tests/test_export_prompt_pack.py` adds regression coverage for discovery, pack contents, duplicate selection, invalid Skills, path traversal, and adapters.
+- `.github/workflows/quality.yml` runs the test and validation commands on pushes, pull requests, and manual dispatch.
+
+The new evaluation cases 45–47 cover adaptive routing, capability/permission honesty, and release regression gates. CI definitions are not test results: check the Actions run for actual execution status.
