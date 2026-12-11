@@ -16,8 +16,8 @@ def audit_content(content: str) -> list[dict[str, str]]:
     lines = content.splitlines()
     headings = [line.strip().lstrip('#').strip().casefold() for line in lines if line.strip().startswith('#')]
     issues = []
-    if not lines or not lines[0].startswith('# '):
-        issues.append({'severity': 'error', 'code': 'missing-title', 'message': 'First line must be a level-one Skill title.'})
+    if not any(line.startswith('# ') for line in lines):
+        issues.append({'severity': 'error', 'code': 'missing-title', 'message': 'Skill must contain a level-one title heading; frontmatter before the title is allowed.'})
     words = len(content.split())
     if words < 60:
         issues.append({'severity': 'warning', 'code': 'very-short', 'message': 'Skill has fewer than 60 words; verify that its guidance is complete.'})
