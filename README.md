@@ -202,3 +202,26 @@ The `TEMPLATES/` directory contains reusable working briefs, decision records, t
 
 ## Regression evaluation library
 EVALUATIONS/CASES/ now includes cases 10–15 covering multimodal evidence, memory deletion, release rollback, Roblox server authority, spatial units/frames, and bounded retry behavior. These are test specifications, not proof that the system passed them.
+
+
+
+## Deep understanding and communication repair
+| Module | Purpose |
+|---|---|
+| PRAGMATIC-UNDERSTANDING | Interpret informal, fragmented, misspelled, and noisy messages |
+| REFERENCE-RESOLUTION | Resolve pronouns, "same as before", and artifact references |
+| CONSTRAINT-EXTRACTION | Extract exact requirements, exclusions, priorities, and acceptance criteria |
+| USER-INTENT-RECONSTRUCTION | Recover intent from shorthand, dictation, and incomplete prompts |
+| CONTEXTUAL-INFERENCE | Distinguish supported inference from guesses and unknowns |
+| MISUNDERSTANDING-RECOVERY | Correct course after user feedback without collateral changes |
+| EXAMPLE-DRIVEN-SPECIFICATION | Turn screenshots and examples into testable design requirements |
+| REASONING-VERIFICATION | Check logic, evidence, calculations, constraints, and deliverables |
+
+## Understanding and continuous-improvement systems
+- SYSTEMS/UNDERSTANDING-PIPELINE.md defines the end-to-end path from raw message to verified delivery.
+- SYSTEMS/CONTEXT-RESOLUTION-ORDER.md defines which context sources to trust and when.
+- SYSTEMS/UNCERTAINTY-AND-CLARIFICATION.md defines when to infer, default, or ask one focused question.
+- SYSTEMS/CONTINUOUS-EVALUATION-ENGINE.md defines reproducible evaluation, metrics, regression, and governance.
+- SYSTEMS/FEEDBACK-TO-IMPROVEMENT.md turns corrections into root-cause fixes.
+- SYSTEMS/SEMANTIC-TEST-DATASET.md defines diverse noisy, multilingual, and multimodal test coverage.
+- EVALUATIONS/CASES/16–21 cover typos/slang, ambiguous references, missing constraints, corrections, implicit intent, and multimodal references.
