@@ -109,3 +109,6 @@ Use these when changing capability detection, routing, platform adapters, or rel
 
 ## Local auto-router regression
 The exporter test suite also checks that the deterministic route helper selects expected Roblox modules, rejects empty task text, and enforces its Skill-count bound. These tests validate specific keyword rules only; they do not establish broad natural-language understanding.
+
+## Skill discovery and catalog evaluation
+- CASES/48-live-skill-catalog.md checks dynamic discovery, full-content search, heuristic categories, and JSON output.
