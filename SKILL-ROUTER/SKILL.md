@@ -97,3 +97,6 @@ The `tools/validate_repository.py` validator checks baseline structure, source s
 
 ## Controlled Skill improvement and approval
 When the Skill auditor reports findings, use `tools/propose_skill_improvements.py` to create a review queue. Treat all suggestions as hypotheses, not automatic fixes. Never overwrite a specialist Skill as part of proposal generation. Implement approved edits on a candidate branch, inspect the exact diff, run structural and behavioral checks, and require human approval before merging. A lower warning count alone does not prove better task performance. Use EVALUATIONS/CASES/50-controlled-skill-improvement.md for this workflow.
+
+## Benchmarking Skill revisions
+For a proposed Skill revision, preserve the baseline and evaluate both versions against the same relevant cases in equivalent sessions. Record model/configuration, loaded modules, tools, raw outputs, evaluator, and evidence. Use `tools/benchmark_skill_versions.py` to compare paired records. Do not compare runs with mismatched case IDs or treat not-run cases as passes. Regressions and critical failures block review eligibility. The tool does not execute models or auto-promote; human review of evidence and the exact diff remains mandatory. See evaluation case 51.
