@@ -10,6 +10,10 @@ Adapters make the same NEXUS knowledge base usable across AI products with diffe
 - `TOQI-AND-OTHER-AIS.md`: workflow for assistants that can browse, inspect media, or use external tools but do not support Skills/plugins.
 - `NO-SKILLS-MODE.md`: compact fallback for assistants with only one prompt/context field.
 
+## Claude repository onboarding
+
+For Claude Code or a Claude environment with GitHub/repository access, start with the root `CLAUDE.md` and follow `CLAUDE-REPOSITORY-INGESTION.md`. That guide explains repository access, bounded onboarding, a copy-and-paste startup prompt, and how to keep the context current. Sharing a URL alone does not guarantee that Claude can read the repository or permanently learn it.
+
 ## Recommended workflow
 
 1. Keep the full NEXUS repository as the source of truth.
